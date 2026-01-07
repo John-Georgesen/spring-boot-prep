@@ -1,14 +1,17 @@
 package com.example.demo;
 
 import org.junit.jupiter.api.Test;
+
+import com.example.demo.services.GroupAnagramService;
+
 import java.util.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-public class AnagramServiceTest {
+public class GroupAnagramServiceTest {
 
     @Test
     public void testAnagrams() {
-        AnagramService service = new AnagramService();
+        GroupAnagramService service = new GroupAnagramService();
 
         List<String> input = Arrays.asList("eat","tea","tan","ate","nat","bat");
 
